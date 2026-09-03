@@ -61,7 +61,7 @@ export default function TabsLayout() {
         options={{
           title: 'Inicio',
           tabBarIcon: ({ focused }) => <TabIcon name="home" focused={focused} />,
-          headerTitle: 'Yacita',
+          headerShown: false,
         }}
       />
       <Tabs.Screen
