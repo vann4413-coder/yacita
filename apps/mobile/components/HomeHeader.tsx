@@ -15,6 +15,14 @@ const LABELS: Record<Filter, string> = {
   OSTEO: 'Osteo',
 };
 
+const ICONS: Record<Filter, keyof typeof Ionicons.glyphMap> = {
+  TODO: 'apps-outline',
+  FISIO: 'body-outline',
+  MASAJE: 'hand-left-outline',
+  QUIRO: 'fitness-outline',
+  OSTEO: 'pulse-outline',
+};
+
 interface HomeHeaderProps {
   selected: Filter;
   onChangeFilter: (v: Filter) => void;
@@ -82,8 +90,13 @@ export function HomeHeader({
             key={f}
             onPress={() => onChangeFilter(f)}
             activeOpacity={0.7}
-            style={[styles.chip, selected === f && styles.chipActive]}
+            style={[styles.chip, styles.chipWithIcon, selected === f && styles.chipActive]}
           >
+            <Ionicons
+              name={ICONS[f]}
+              size={14}
+              color={selected === f ? colors.white : colors.gray600}
+            />
             <Text style={[styles.chipLabel, selected === f && styles.chipLabelActive]}>
               {LABELS[f]}
             </Text>
@@ -161,6 +174,11 @@ const styles = StyleSheet.create({
     backgroundColor: colors.bgSoft,
     borderWidth: 1,
     borderColor: '#E8E8E8',
+  },
+  chipWithIcon: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    gap: 5,
   },
   chipActive: {
     backgroundColor: colors.primary,
