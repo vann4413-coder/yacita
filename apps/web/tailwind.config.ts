@@ -8,7 +8,7 @@ const config: Config = {
         primary:   '#1B4332',
         turquoise: '#79C8C5',
         cta:       '#F47E36',
-        flash:     '#FFD166',
+        urgent:    '#FFD166',
         ytext:     '#1a1a1a',
         bgsoft:    '#F7F7F7',
         bgdark:    '#1B4332',
