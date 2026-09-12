@@ -1,3 +1,4 @@
+import React from 'react';
 import { View, Text, StyleSheet, ScrollView, TouchableOpacity, TextInput } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { Ionicons } from '@expo/vector-icons';
@@ -15,7 +16,7 @@ const LABELS: Record<Filter, string> = {
   OSTEO: 'Osteo',
 };
 
-const ICONS: Record<Filter, keyof typeof Ionicons.glyphMap> = {
+const ICONS: Record<Filter, string> = {
   TODO: 'apps-outline',
   FISIO: 'body-outline',
   MASAJE: 'hand-left-outline',
@@ -93,7 +94,7 @@ export function HomeHeader({
             style={[styles.chip, styles.chipWithIcon, selected === f && styles.chipActive]}
           >
             <Ionicons
-              name={ICONS[f]}
+              name={ICONS[f] as React.ComponentProps<typeof Ionicons>['name']}
               size={14}
               color={selected === f ? colors.white : colors.gray600}
             />
