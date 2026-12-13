@@ -45,7 +45,7 @@ const PLANS = [
     highlight: true,
     badge: 'Más popular',
     description: 'Para clínicas que quieren maximizar su ocupación.',
-    cta: 'Empezar gratis 14 días',
+    cta: 'Elegir Plan Pro',
     ctaHref: '/clinic/register?plan=pro',
     ctaVariant: 'cta' as const,
     features: [
