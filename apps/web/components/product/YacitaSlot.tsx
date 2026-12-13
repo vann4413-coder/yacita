@@ -54,7 +54,7 @@ export function YacitaSlot({
       {/* Foto o placeholder de marca */}
       <div className="h-36 bg-gradient-to-br from-primary to-turquoise relative flex items-center justify-center">
         {photoUrl ? (
-          // eslint-disable-next-line @next/next/no-img-element
+          // 
           <img src={photoUrl} alt={clinicName} className="w-full h-full object-cover" />
         ) : (
           <span className="text-3xl font-extrabold font-heading text-white/90">
